@@ -1,0 +1,143 @@
+<%- include("header.ejs") %>
+    <main class="container">
+        <div class="row g-5">
+            <div class="col-md-8">
+                <h2 class="pb-4 mb-4 fst-italic border-bottom">
+                    <%= mainTitle %>
+                </h2>
+                <article class="blog-post">
+                    <h2 class="display-5 link-body-emphasis mb-1">History</h2>
+                    <p class="blog-post-meta">July 27, 2025 by <a href="#">J-27</a></p>
+                    <p>The purpose of this blog is to highlight the importance of Muay Thai in Thailand and explore why it is becoming increasingly popular around the world.</p>
+                    <hr>
+                    <h2>The Cultural Power and Global Rise of Muay Thai</h2>
+                    <blockquote class="blockquote">
+                        Muay Thai is deeply rooted in Thai culture and is considered both a national sport and a cultural tradition.
+                        <footer>— Information provided by <cite>ChatGPT</cite></footer>
+                    </blockquote>
+                    <p>
+                        Muay Thai, also known as “The Art of Eight Limbs,” is far more than just a combat sport in Thailand—it’s a deep-rooted cultural tradition and national symbol.
+                        Developed hundreds of years ago as a form of self-defense during times of war, Muay Thai evolved into a structured martial art practiced by soldiers and common people alike.
+                        Today, it is Thailand’s national sport, woven into the fabric of its identity, history, and values.
+                    </p>
+                    <p>
+                        Muay Thai is important in Thailand because it reflects core elements of Thai culture: respect, discipline, perseverance, and spiritual connection.
+                        Fighters often perform the Wai Kru Ram Muay, a ceremonial dance that honors their trainers, families, and ancestors, showing that Muay Thai is about more than physical strength.
+                        It's about heart and humility.
+                    </p>
+                    <p>
+                        In recent decades, Muay Thai has seen an explosive rise in global popularity. Its effectiveness in MMA competitions, combined with its intense physical conditioning, 
+                        has attracted fighters and fitness enthusiasts from around the world. Tourists travel to Thailand not only to witness fights but to train in authentic camps, embracing the discipline and philosophy
+                        behind the sport.
+                    </p>
+                    <p>
+                        Social media, documentaries, and international tournaments have further helped spread awareness, turning Muay Thai into a global phenomenon. 
+                        Despite its growing fame, the sport has managed to retain its authentic Thai roots, making it both a modern success and a proud cultural treasure.
+                    </p>
+                    <h3>List of Reason</h3>
+                    <p>
+                        Muay Thai, or “The Art of Eight Limbs,” is more than just a combat sport in Thailand—it’s a vital part of the nation's cultural heritage and identity:
+                    </p>
+                    <ul>
+                        <h4>Why Muay Thai is Important in Thailand</h4>
+                        <li>🥊 Historical Significance: Originated as a battlefield martial art for Thai warriors centuries ago.</li>
+                        <li>🇹🇭 National Identity: Recognized as Thailand’s national sport and cultural symbol.</li>
+                        <li>🙏 Spiritual and Cultural Practice: Includes the Wai Kru Ram Muay dance to show respect to teachers, ancestors, and traditions.</li>
+                        <li>💪 Values and Discipline: Embodies Thai values like respect, perseverance, humility, and discipline.</li>
+                        <li>👨‍👩‍👧‍👦 Community and Legacy: Passed down through generations, often starting from a young age in local communities.</li>
+                    </ul>
+                    <ul>
+                        <h4>Why Muay Thai Has Gained Global Popularity</h4>
+                        <li>🌍 International Exposure: Featured in MMA and widely promoted through YouTube, documentaries, and social media.</li>
+                        <li>🧠 Full-Body and Mental Training: Offers intense physical conditioning and mental toughness, appealing to fitness and martial arts communities.</li>
+                        <li>✈️ Muay Thai Tourism: Tourists travel to Thailand to train in authentic gyms and experience the culture firsthand.</li>
+                        <li>🏆 Competitive Success: Proven effectiveness in global combat sports has raised its reputation worldwide.</li>
+                        <li>❤️ Cultural Respect: Maintains its spiritual and traditional roots even as it spreads globally.</li>
+                    </ul>
+                </article>
+                <% if ( locals.posts ) { %>
+                    <% posts.forEach(post => { %>
+                    <hr>
+                    <article class="blog-post">
+                        <h2><%= post.title %></h2>
+                        <p class="blog-post-meta"><%= post.date %> by <a href="#"><%= post.name %></a></p>
+                        <p><%= post.message %></p>
+                    </article>
+                    <% }); %>
+                <% } %>
+                <nav class="blog-pagination" aria-label="Pagination"> 
+                    <a class="btn btn-outline-primary rounded-pill" href="#">Older</a>
+                    <a class="btn btn-outline-secondary rounded-pill disabled"aria-disabled="true">Newer</a>
+                </nav>
+            </div>
+            <div class="col-md-4">
+                <div class="position-sticky" style="top: 2rem;">
+                    <div>
+                        <h4 class="fst-italic">Recent posts</h4>
+                        <ul class="list-unstyled">
+                            <li>
+                                <a class="d-flex flex-column flex-lg-row gap-3 align-items-start align-items-lg-center py-3 link-body-emphasis text-decoration-none border-top" href="#">
+                                    <svg aria-hidden="true" class="bd-placeholder-img " height="96" preserveAspectRatio="xMidYMid slice" width="100%" xmlns="http://www.w3.org/2000/svg">
+                                        <rect width="100%" height="100%" fill="#777"></rect>
+                                    </svg>
+                                    <div class="col-lg-8">
+                                        <h6 class="mb-0">Example blog post title</h6>
+                                        <small class="text-body-secondary">January 15, 2024</small>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="d-flex flex-column flex-lg-row gap-3 align-items-start align-items-lg-center py-3 link-body-emphasis text-decoration-none border-top" href="#">
+                                    <svg aria-hidden="true" class="bd-placeholder-img " height="96" preserveAspectRatio="xMidYMid slice" width="100%" xmlns="http://www.w3.org/2000/svg">
+                                        <rect width="100%" height="100%" fill="#777"></rect>
+                                    </svg>
+                                    <div class="col-lg-8">
+                                        <h6 class="mb-0">This is another blog post title</h6>
+                                        <small class="text-body-secondary">January 14, 2024</small>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="d-flex flex-column flex-lg-row gap-3 align-items-start align-items-lg-center py-3 link-body-emphasis text-decoration-none border-top" href="#">
+                                    <svg aria-hidden="true" class="bd-placeholder-img " height="96" preserveAspectRatio="xMidYMid slice" width="100%" xmlns="http://www.w3.org/2000/svg">
+                                        <rect width="100%" height="100%" fill="#777"></rect>
+                                    </svg>
+                                    <div class="col-lg-8">
+                                        <h6 class="mb-0">Longer blog post title: This one has multiple lines!</h6>
+                                        <small class="text-body-secondary">January 13, 2024</small>
+                                    </div>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="fst-italic">Archives</h4>
+                        <ol class="list-unstyled mb-0">
+                            <li><a href="#">March 2021</a></li>
+                            <li><a href="#">February 2021</a></li>
+                            <li><a href="#">January 2021</a></li>
+                            <li><a href="#">December 2020</a></li>
+                            <li><a href="#">November 2020</a></li>
+                            <li><a href="#">October 2020</a></li>
+                            <li><a href="#">September 2020</a></li>
+                            <li><a href="#">August 2020</a></li>
+                            <li><a href="#">July 2020</a></li>
+                            <li><a href="#">June 2020</a></li>
+                            <li><a href="#">May 2020</a></li>
+                            <li><a href="#">April 2020</a></li>
+                        </ol>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="fst-italic">Elsewhere</h4>
+                        <ol class="list-unstyled">
+                            <li><a href="#">GitHub</a></li>
+                            <li><a href="#">Social</a></li>
+                            <li><a href="#">Facebook</a></li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+<%- include("footer.ejs") %>
